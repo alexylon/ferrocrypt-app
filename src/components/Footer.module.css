@@ -20,7 +20,7 @@
   border-top: 1px solid var(--line-2);
 }
 
-/* The mark beside the name and tagline, as tall as both together. */
+/* The app's icon beside the name and tagline, as tall as both together. */
 .brand {
   display: flex;
   align-items: center;
@@ -28,16 +28,14 @@
 }
 
 .brandMark {
-  display: inline-flex;
+  display: block;
   flex: none;
-  align-items: center;
-  justify-content: center;
-  width: 54px;
-  height: 54px;
-  border: 1px solid var(--line-2);
-  border-radius: var(--radius-md);
-  background: var(--ink-2);
-  color: var(--cyan-1);
+  /* the name's line, the gap and the tagline's line */
+  width: calc(1.75rem + 0.35rem + 1.6em);
+  height: calc(1.75rem + 0.35rem + 1.6em);
+  /* a ring on the icon's own corners, so its dark edge stands out from the band */
+  border-radius: 20%;
+  box-shadow: 0 0 0 1px var(--line-3);
 }
 
 .identity {
@@ -110,6 +108,7 @@
 
   .brand {
     flex-direction: column;
+    align-items: center;
     gap: 0.9rem;
   }
 

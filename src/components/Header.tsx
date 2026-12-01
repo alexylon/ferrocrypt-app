@@ -1,5 +1,5 @@
 import styles from "./Header.module.css";
-import { GitHub, ShieldKey } from "./Icons";
+import { GitHub } from "./Icons";
 
 const nav = [
   { id: "features", label: "Features" },
@@ -13,9 +13,13 @@ export default function Header() {
     <header className={styles.header}>
       <div className={`container ${styles.inner}`}>
         <a className={styles.logo} href="#top">
-          <span className={styles.logoMark}>
-            <ShieldKey size={22} />
-          </span>
+          <img
+            className={styles.logoMark}
+            src="/images/app_icon.png"
+            alt=""
+            width="32"
+            height="32"
+          />
           <span className={styles.logoText}>
             Ferro<span className={styles.logoAccent}>Crypt</span>
           </span>
@@ -37,7 +41,7 @@ export default function Header() {
             rel="noopener noreferrer"
             aria-label="FerroCrypt on GitHub"
           >
-            <GitHub width={16} height={16} />
+            <GitHub width={20} height={20} />
             <span className={styles.githubLabel}>GitHub</span>
           </a>
           <a className={styles.cta} href="#download">

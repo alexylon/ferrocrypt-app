@@ -1,5 +1,5 @@
 import styles from "./Footer.module.css";
-import { Book, Cube, EuFlag, GitHub, ShieldCheck, ShieldKey } from "./Icons";
+import { Book, Cube, EuFlag, GitHub, ShieldCheck } from "./Icons";
 
 export default function Footer() {
   return (
@@ -7,9 +7,14 @@ export default function Footer() {
       <div className="container">
         <div className={styles.top}>
           <div className={styles.brand}>
-            <span className={styles.brandMark}>
-              <ShieldKey size={28} />
-            </span>
+            <img
+              className={styles.brandMark}
+              src="/images/app_icon.png"
+              alt=""
+              width="60"
+              height="60"
+              loading="lazy"
+            />
             <div className={styles.identity}>
               <span className={styles.brandText}>
                 Ferro<span className={styles.brandAccent}>Crypt</span>

@@ -2,51 +2,6 @@ import type { SVGProps } from "react";
 
 type IconProps = SVGProps<SVGSVGElement>;
 
-export function ShieldKey({ size = 22, ...props }: IconProps & { size?: number }) {
-  return (
-    <svg
-      width={size}
-      height={size}
-      viewBox="0 0 32 32"
-      fill="none"
-      xmlns="http://www.w3.org/2000/svg"
-      aria-hidden="true"
-      {...props}
-    >
-      <path
-        d="M16 3.5 5.5 7v8.4c0 6.8 4.6 10.9 10.5 13.1 5.9-2.2 10.5-6.3 10.5-13.1V7L16 3.5Z"
-        stroke="url(#sk-stroke)"
-        strokeWidth="1.5"
-        strokeLinejoin="round"
-        fill="url(#sk-fill)"
-      />
-      <circle cx="16" cy="14" r="2.6" stroke="currentColor" strokeWidth="1.5" />
-      <path
-        d="M16 16.6v5.4"
-        stroke="currentColor"
-        strokeWidth="1.5"
-        strokeLinecap="round"
-      />
-      <path
-        d="M16 20.2h1.6"
-        stroke="currentColor"
-        strokeWidth="1.5"
-        strokeLinecap="round"
-      />
-      <defs>
-        <linearGradient id="sk-stroke" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse">
-          <stop stopColor="#7df3ff" />
-          <stop offset="1" stopColor="#0ab3c4" />
-        </linearGradient>
-        <linearGradient id="sk-fill" x1="0" y1="0" x2="0" y2="32" gradientUnits="userSpaceOnUse">
-          <stop stopColor="#0c1424" />
-          <stop offset="1" stopColor="#080d1a" />
-        </linearGradient>
-      </defs>
-    </svg>
-  );
-}
-
 export function Lock(props: IconProps) {
   return (
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" {...props}>
