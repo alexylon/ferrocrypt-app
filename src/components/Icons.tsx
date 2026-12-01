@@ -218,15 +218,18 @@ const EU_STARS = Array.from({ length: EU_STAR_COUNT }, (_, k) => {
 });
 
 /** The EU flag in its official colours, `height` pixels tall. */
-export function EuFlag({ height = 18, ...props }: IconProps & { height?: number }) {
+export function EuFlag({
+  height = 18,
+  ...props
+}: Omit<IconProps, "width" | "height" | "viewBox"> & { height?: number }) {
   return (
     <svg
+      {...props}
       width={(height * EU_FLAG_WIDTH) / EU_FLAG_HEIGHT}
       height={height}
       viewBox={`0 0 ${EU_FLAG_WIDTH} ${EU_FLAG_HEIGHT}`}
       xmlns="http://www.w3.org/2000/svg"
       aria-hidden="true"
-      {...props}
     >
       <rect width={EU_FLAG_WIDTH} height={EU_FLAG_HEIGHT} rx={EU_FLAG_CORNER} fill={EU_BLUE} />
       <g fill={EU_GOLD}>

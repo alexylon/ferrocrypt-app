@@ -56,7 +56,7 @@ export default function Footer() {
 
           <div className={styles.bottom}>
             <p className={styles.legal}>
-              © 2026{" "}
+              © {__BUILD_YEAR__}{" "}
               <a
                 href="https://github.com/alexylon"
                 target="_blank"
