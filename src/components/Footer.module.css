@@ -1,81 +1,103 @@
 .footer {
-  padding: 3rem 0;
-  border-top: 1px solid rgba(36, 51, 88, 0.5);
-  background: linear-gradient(180deg, transparent, rgba(5, 8, 16, 0.6));
+  padding: 2.5rem 0;
+  font-size: 0.9375rem;
 }
 
-.inner {
-  display: grid;
-  grid-template-columns: auto 1fr auto;
-  align-items: center;
+.card {
+  padding: 1.75rem;
+  border: 1px solid var(--line-2);
+  border-radius: var(--radius-lg);
+  background: var(--ink-1);
+}
+
+.top,
+.bottom {
+  display: flex;
+  justify-content: space-between;
   gap: 2rem;
+}
+
+.top {
+  align-items: flex-start;
+}
+
+.bottom {
+  align-items: center;
+  margin-top: 2rem;
+  padding-top: 2.25rem;
+  border-top: 1px solid var(--line-1);
+}
+
+.identity {
+  display: grid;
+  gap: 0.75rem;
+  justify-items: start;
 }
 
 .brand {
   display: inline-flex;
   align-items: center;
-  gap: 0.55rem;
+  gap: 0.7rem;
 }
 
 .brandMark {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 28px;
-  height: 28px;
-  border-radius: 7px;
-  background: linear-gradient(180deg, #0f1a2e, #080d1a);
-  border: 1px solid var(--line-2);
+  width: 38px;
+  height: 38px;
+  border-radius: var(--radius-sm);
+  background: var(--ink-3);
   color: var(--cyan-1);
 }
 
 .brandText {
-  font-size: 0.95rem;
-  font-weight: 600;
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1;
   color: var(--text-1);
-  letter-spacing: -0.01em;
+  letter-spacing: -0.02em;
 }
 
 .brandAccent {
   color: var(--cyan-2);
-  font-weight: 500;
 }
 
-.meta {
-  font-size: 0.85rem;
-  color: var(--text-3);
-  text-align: center;
-  line-height: 1.55;
-}
-
-.meta a {
+.tagline,
+.madeIn {
   color: var(--text-2);
+  color: color-mix(in srgb, var(--text-2), var(--text-3));
 }
 
-.flag {
-  height: 1em;
-  width: auto;
-  vertical-align: -0.14em;
-  border-radius: 2px;
+.legal {
+  color: var(--text-3);
 }
 
-.meta a:hover {
+.legal a {
+  color: inherit;
+  transition: color 0.15s ease;
+}
+
+.legal a:hover {
   color: var(--cyan-1);
 }
 
-.meta em {
-  font-style: italic;
-  color: var(--cyan-2);
+.madeIn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
 }
 
 .links {
   display: flex;
-  gap: 1.5rem;
-  font-size: 0.85rem;
+  gap: 1.25rem;
 }
 
 .links a {
-  color: var(--text-3);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  color: var(--text-2);
   transition: color 0.15s ease;
 }
 
@@ -84,10 +106,19 @@
 }
 
 @media (max-width: 880px) {
-  .inner {
-    grid-template-columns: 1fr;
+  .card {
+    padding: 1.5rem 1.25rem;
+  }
+
+  .top,
+  .bottom {
+    flex-direction: column;
+    align-items: center;
     text-align: center;
     gap: 1.25rem;
+  }
+
+  .identity {
     justify-items: center;
   }
 
