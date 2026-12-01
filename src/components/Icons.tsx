@@ -81,7 +81,7 @@ export function FilesShield(props: IconProps) {
 
 export function Cube(props: IconProps) {
   return (
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" {...props}>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" {...props}>
       <path d="m12 2.5 9 5v9l-9 5-9-5v-9l9-5Z" />
       <path d="m3.5 7.5 8.5 5 8.5-5" />
       <path d="M12 12.5V21" />
@@ -154,9 +154,18 @@ export function CopyIcon(props: IconProps) {
   );
 }
 
+export function Book(props: IconProps) {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" {...props}>
+      <path d="M2.5 4H8a4 4 0 0 1 4 4v12.5a3 3 0 0 0-3-3H2.5V4Z" />
+      <path d="M21.5 4H16a4 4 0 0 0-4 4v12.5a3 3 0 0 1 3-3h6.5V4Z" />
+    </svg>
+  );
+}
+
 export function ShieldCheck(props: IconProps) {
   return (
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" {...props}>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" {...props}>
       <path d="M12 2.5 4 5v6.2c0 5.1 3.6 8 8 9.3 4.4-1.3 8-4.2 8-9.3V5l-8-2.5Z" />
       <path d="m9 12 2 2 4-4" />
     </svg>
