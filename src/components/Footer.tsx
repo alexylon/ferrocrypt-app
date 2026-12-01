@@ -6,18 +6,18 @@ export default function Footer() {
     <footer className={styles.footer}>
       <div className="container">
         <div className={styles.top}>
-          <div className={styles.identity}>
-            <div className={styles.brand}>
-              <span className={styles.brandMark}>
-                <ShieldKey size={24} />
-              </span>
+          <div className={styles.brand}>
+            <span className={styles.brandMark}>
+              <ShieldKey size={28} />
+            </span>
+            <div className={styles.identity}>
               <span className={styles.brandText}>
                 Ferro<span className={styles.brandAccent}>Crypt</span>
               </span>
+              <p className={styles.tagline}>
+                File and folder encryption in pure Rust.
+              </p>
             </div>
-            <p className={styles.tagline}>
-              File and folder encryption in pure Rust.
-            </p>
           </div>
 
           <nav className={styles.links} aria-label="Project links">
@@ -26,7 +26,7 @@ export default function Footer() {
               target="_blank"
               rel="noopener noreferrer"
             >
-              <GitHub width={16} height={16} />
+              <GitHub width={20} height={20} />
               GitHub
             </a>
             <a
@@ -34,7 +34,7 @@ export default function Footer() {
               target="_blank"
               rel="noopener noreferrer"
             >
-              <Cube width={16} height={16} />
+              <Cube width={20} height={20} />
               crates.io
             </a>
             <a
@@ -42,7 +42,7 @@ export default function Footer() {
               target="_blank"
               rel="noopener noreferrer"
             >
-              <Book width={16} height={16} />
+              <Book width={20} height={20} />
               docs.rs
             </a>
             <a
@@ -50,7 +50,7 @@ export default function Footer() {
               target="_blank"
               rel="noopener noreferrer"
             >
-              <ShieldCheck width={16} height={16} />
+              <ShieldCheck width={20} height={20} />
               Security
             </a>
           </nav>
@@ -60,7 +60,7 @@ export default function Footer() {
           <p className={styles.legal}>
             © {__BUILD_YEAR__}{" "}
             <a
-              href="https://github.com/alexylon"
+              href="https://alexo.io/"
               target="_blank"
               rel="noopener noreferrer"
             >
