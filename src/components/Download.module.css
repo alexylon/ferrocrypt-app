@@ -52,12 +52,14 @@
   transition: opacity 0.2s ease;
 }
 
-.platform:hover {
+a.platform:hover,
+.platform:focus-within {
   border-color: var(--cyan-4);
   transform: translateY(-3px);
 }
 
-.platform:hover::after {
+a.platform:hover::after,
+.platform:focus-within::after {
   opacity: 1;
 }
 
@@ -106,9 +108,22 @@
   transition: color 0.2s ease, transform 0.2s ease;
 }
 
-.platform:hover .platformCta {
+a.platform:hover .platformCta,
+.platformActions a:hover,
+.platformActions a:focus-visible {
   color: var(--cyan-1);
   transform: translateX(2px);
+}
+
+.platformActions {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 1.25rem;
+}
+
+.platformActions a {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
 }
 
 /* Developer install */

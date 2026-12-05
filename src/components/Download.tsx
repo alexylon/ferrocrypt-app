@@ -3,6 +3,8 @@ import { platforms } from "../data/platforms";
 import { Arrow, GitHub } from "./Icons";
 import styles from "./Download.module.css";
 
+const latestRelease = "https://github.com/alexylon/ferrocrypt/releases/latest";
+
 export default function Download() {
   return (
     <section id="download" className={styles.section}>
@@ -15,7 +17,7 @@ export default function Download() {
           <p className="section-lede">
             Pre-built desktop packages for macOS, Linux, and Windows are on the{" "}
             <a
-              href="https://github.com/alexylon/ferrocrypt/releases/latest"
+              href={latestRelease}
               target="_blank"
               rel="noopener noreferrer"
             >
@@ -26,26 +28,64 @@ export default function Download() {
         </div>
 
         <div className={styles.platforms}>
-          {platforms.map(({ Icon, name, artifacts, note }) => (
-            <a
-              key={name}
-              href="https://github.com/alexylon/ferrocrypt/releases/latest"
-              target="_blank"
-              rel="noopener noreferrer"
-              className={styles.platform}
-            >
-              <span className={styles.platformIcon}>
-                <Icon width={26} height={26} />
-              </span>
-              <h3 className={styles.platformName}>{name}</h3>
-              <p className={styles.platformArtifacts}>{artifacts}</p>
-              <p className={styles.platformNote}>{note}</p>
-              <span className={styles.platformCta}>
-                Download
-                <Arrow width={14} height={14} />
-              </span>
-            </a>
-          ))}
+          {platforms.map(
+            ({ Icon, name, artifacts, note, downloadLabel, secondaryDownload }) => {
+              const details = (
+                <>
+                  <span className={styles.platformIcon}>
+                    <Icon width={26} height={26} />
+                  </span>
+                  <h3 className={styles.platformName}>{name}</h3>
+                  <p className={styles.platformArtifacts}>{artifacts}</p>
+                  <p className={styles.platformNote}>{note}</p>
+                </>
+              );
+
+              if (secondaryDownload) {
+                return (
+                  <article key={name} className={styles.platform}>
+                    {details}
+                    <div className={styles.platformActions}>
+                      <a
+                        className={styles.platformCta}
+                        href={latestRelease}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                      >
+                        {downloadLabel ?? "Download"}
+                        <Arrow width={14} height={14} />
+                      </a>
+                      <a
+                        className={styles.platformCta}
+                        href={secondaryDownload.href}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                      >
+                        {secondaryDownload.label}
+                        <Arrow width={14} height={14} />
+                      </a>
+                    </div>
+                  </article>
+                );
+              }
+
+              return (
+                <a
+                  key={name}
+                  href={latestRelease}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className={styles.platform}
+                >
+                  {details}
+                  <span className={styles.platformCta}>
+                    Download
+                    <Arrow width={14} height={14} />
+                  </span>
+                </a>
+              );
+            },
+          )}
         </div>
 
         <div className={styles.advanced}>
