@@ -6,6 +6,8 @@ export interface Platform {
   name: string;
   artifacts: string;
   note: string;
+  downloadLabel?: string;
+  secondaryDownload?: { href: string; label: string };
 }
 
 export const platforms: Platform[] = [
@@ -18,8 +20,10 @@ export const platforms: Platform[] = [
   {
     Icon: Linux,
     name: "Linux",
-    artifacts: ".deb · .rpm · AppImage",
-    note: "Built for Debian/Ubuntu, Fedora/RHEL.",
+    artifacts: ".deb · Snap",
+    note: "Debian/Ubuntu (.deb): x86-64. Snap: x86-64 and ARM64.",
+    downloadLabel: "Find the .deb",
+    secondaryDownload: { href: "https://snapcraft.io/ferrocrypt", label: "Snap Store" },
   },
   {
     Icon: Windows,
