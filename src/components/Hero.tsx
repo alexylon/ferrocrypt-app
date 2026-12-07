@@ -24,7 +24,7 @@ export default function Hero() {
           <h1 className={styles.title}>
             File and folder encryption,
             <br />
-            <span className={styles.titleAccent}>readable end to end.</span>
+            <span className={styles.titleAccent}>verifiable end to end.</span>
           </h1>
 
           <p className={styles.lede}>
