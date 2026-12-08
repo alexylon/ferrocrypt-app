@@ -24,6 +24,11 @@ const primitives: Primitive[] = [
     note: "Curve25519 elliptic-curve Diffie-Hellman",
   },
   {
+    role: "Post-quantum public-key agreement",
+    name: "X-Wing (ML-KEM-768 + X25519)",
+    note: "Safe unless ML-KEM-768 and X25519 are both broken",
+  },
+  {
     role: "Key derivation",
     name: "HKDF-SHA3-256",
     note: "Domain-separated, per recipient",

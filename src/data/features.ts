@@ -27,7 +27,7 @@ export const features: Feature[] = [
     Icon: Key,
     title: "Two encryption modes",
     description:
-      "Encrypt with a passphrase (Argon2id) or with one or more X25519 recipient public keys. Both modes write the same .fcr file format; the receiver does not need to know which was used.",
+      "Encrypt with a passphrase (Argon2id) or with one or more recipient public keys, X25519 or post-quantum. Both modes write the same .fcr file format; the receiver does not need to know which was used.",
   },
   {
     Icon: FilesShield,
@@ -51,7 +51,7 @@ export const features: Feature[] = [
     Icon: Plug,
     title: "Multi-recipient files",
     description:
-      "A single .fcr file can be encrypted to several X25519 public keys at once; any matching private key can decrypt it. Public keys can be shared as fcr1… recipient strings.",
+      "With the command line, a single .fcr file can be encrypted to several public keys of one type at once; any matching private key can decrypt it. Public keys can be shared as fcr1… recipient strings.",
   },
   {
     Icon: Terminal,

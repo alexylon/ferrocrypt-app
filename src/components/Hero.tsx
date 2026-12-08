@@ -5,6 +5,7 @@ const primitives = [
   "XChaCha20-Poly1305",
   "Argon2id",
   "X25519",
+  "ML-KEM-768",
   "HKDF-SHA3-256",
 ];
 
@@ -30,7 +31,8 @@ export default function Hero() {
           <p className={styles.lede}>
             <span className="brand-mono">FerroCrypt</span> is a free,
             open-source desktop app that encrypts files and folders with a
-            passphrase or an X25519 key pair. It runs locally, and the{" "}
+            passphrase or a key pair, including post-quantum keys. It runs
+            locally, and the{" "}
             <a
               href="https://github.com/alexylon/ferrocrypt/blob/main/ferrocrypt-lib/FORMAT.md"
               target="_blank"

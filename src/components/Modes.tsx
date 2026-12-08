@@ -43,17 +43,17 @@ export default function Modes() {
             kind="keypair"
             icon={<Key width={22} height={22} />}
             title="Public-key encryption"
-            body="Encryption uses one or more X25519 recipient public keys. Decryption uses the matching password-protected private key. Typical use: sending encrypted data to someone else, or to several recipients at once."
+            body="Encryption uses one or more recipient public keys, X25519 or post-quantum. Decryption uses the matching password-protected private key. Typical use: sending encrypted data to someone else, or, with the command line, to several recipients at once."
             flow={[
-              { label: "Recipient", value: "X25519 public key" },
-              { label: "Agreement", value: "ECDH → HKDF-SHA3-256" },
+              { label: "Recipient", value: "X25519 or post-quantum key" },
+              { label: "Agreement", value: "ECDH or X-Wing → HKDF-SHA3-256" },
               { label: "Payload", value: "XChaCha20-Poly1305" },
               { label: "Verify", value: "SHA3-256 fingerprint" },
             ]}
             bullets={[
-              "Encrypt and decrypt files or folders with a key pair.",
+              "Post-quantum key pairs protect files against a future quantum computer.",
               "Public keys are shared as fcr1… recipient strings.",
-              "Multiple recipients can be combined into a single .fcr file.",
+              "The command line can encrypt one .fcr file for several keys of one type.",
             ]}
           />
         </div>

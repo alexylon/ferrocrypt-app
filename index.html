@@ -7,7 +7,7 @@
     <title>FerroCrypt — File and folder encryption for desktop</title>
     <meta
       name="description"
-      content="Free, open-source desktop app for macOS, Linux, and Windows. Encrypt files and folders with a passphrase or public key. Local-only, written in pure Rust."
+      content="Free, open-source app for macOS, Linux, and Windows. Encrypt files and folders with a passphrase or a key pair, including post-quantum keys. Local-only, pure Rust."
     />
     <meta name="theme-color" content="#050810" />
     <meta name="color-scheme" content="dark" />
@@ -23,7 +23,7 @@
     <meta property="og:title" content="FerroCrypt — Modern File Encryption for Desktop" />
     <meta
       property="og:description"
-      content="Desktop app for encrypting files and folders with a passphrase or X25519 key pair. Pure Rust; XChaCha20-Poly1305, Argon2id, HKDF/HMAC-SHA3-256. Local-only, open source."
+      content="Desktop app for encrypting files and folders with a passphrase or a key pair, including post-quantum keys. Pure Rust; XChaCha20-Poly1305, Argon2id, X25519, ML-KEM-768. Local-only, open source."
     />
     <meta property="og:image" content="https://ferrocrypt.app/images/og.png" />
     <meta property="og:image:width" content="1200" />
@@ -39,7 +39,7 @@
     <meta name="twitter:title" content="FerroCrypt — File and folder encryption for desktop" />
     <meta
       name="twitter:description"
-      content="Desktop app for encrypting files and folders with a passphrase or X25519 key pair. Pure Rust; XChaCha20-Poly1305, Argon2id, HKDF/HMAC-SHA3-256. Local-only, open source."
+      content="Desktop app for encrypting files and folders with a passphrase or a key pair, including post-quantum keys. Pure Rust; XChaCha20-Poly1305, Argon2id, X25519, ML-KEM-768. Local-only, open source."
     />
     <meta name="twitter:image" content="https://ferrocrypt.app/images/og.png" />
 
@@ -60,7 +60,7 @@
         "@type": "SoftwareApplication",
         "name": "FerroCrypt",
         "url": "https://ferrocrypt.app",
-        "description": "FerroCrypt is a desktop application for encrypting files and folders with a passphrase or X25519 key pair. Pure Rust implementation using XChaCha20-Poly1305, Argon2id, X25519, and HKDF/HMAC-SHA3-256.",
+        "description": "FerroCrypt is a desktop application for encrypting files and folders with a passphrase or a key pair, including post-quantum keys. Pure Rust implementation using XChaCha20-Poly1305, Argon2id, X25519, X-Wing (ML-KEM-768 + X25519), and HKDF/HMAC-SHA3-256.",
         "applicationCategory": "SecurityApplication",
         "operatingSystem": "macOS, Linux, Windows",
         "image": "https://ferrocrypt.app/images/screenshots/screenshot-1.png",
@@ -70,6 +70,9 @@
           "XChaCha20-Poly1305",
           "Argon2id",
           "X25519",
+          "ML-KEM-768",
+          "X-Wing",
+          "post-quantum encryption",
           "HKDF-SHA3-256",
           "public-key encryption",
           "passphrase encryption",

@@ -22,7 +22,7 @@ const shots: Shot[] = [
     alt: "FerroCrypt — encrypt with a recipient public key",
     tag: "Key pair · encrypt",
     title: "Encrypt with a recipient’s public key",
-    body: "Select a public key file or paste a fcr1… recipient string. The SHA3-256 fingerprint is shown so you can verify the key out of band.",
+    body: "Select a public key file. The SHA3-256 fingerprint and the key type are shown so you can verify the key out of band.",
   },
   {
     src: "/images/screenshots/screenshot-3.png",
@@ -33,10 +33,10 @@ const shots: Shot[] = [
   },
   {
     src: "/images/screenshots/screenshot-4.png",
-    alt: "FerroCrypt — generate a new X25519 key pair",
-    tag: "Key pair · generate",
-    title: "Generate an X25519 key pair",
-    body: "Choose an output folder and a password for the private key. Existing key pairs in the folder are not overwritten.",
+    alt: "FerroCrypt — create a new post-quantum key pair",
+    tag: "Key pair · create",
+    title: "Create a post-quantum key pair",
+    body: "The key pair combines ML-KEM-768 with X25519. Choose an output folder and a password for the private key. Existing key pairs in the folder are not overwritten.",
   },
 ];
 

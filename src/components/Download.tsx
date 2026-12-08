@@ -84,6 +84,7 @@ export default function Download() {
 ferrocrypt encrypt -i secret.txt -o ./out
 
 # Generate a key pair, encrypt for it
+# (add -t x25519-mlkem768 for a post-quantum key pair)
 ferrocrypt keygen -o ./keys
 ferrocrypt encrypt -i secret.txt -o ./out -k ./keys/public.key
 
