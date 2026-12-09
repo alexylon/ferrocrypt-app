@@ -19,7 +19,7 @@ export default function Hero() {
         <div className={styles.content}>
           <div className={styles.badge}>
             <span className={styles.badgeDot} />
-            <span>v0.3 — pure Rust, no OpenSSL</span>
+            <span>Pure Rust, no OpenSSL</span>
           </div>
 
           <h1 className={styles.title}>

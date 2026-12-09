@@ -26,25 +26,29 @@ export default function Download() {
         </div>
 
         <div className={styles.platforms}>
-          {platforms.map(({ Icon, name, artifacts, note }) => (
-            <a
-              key={name}
-              href="https://github.com/alexylon/ferrocrypt/releases/latest"
-              target="_blank"
-              rel="noopener noreferrer"
-              className={styles.platform}
-            >
+          {platforms.map(({ Icon, name, artifacts, note, downloads }) => (
+            <div key={name} className={styles.platform}>
               <span className={styles.platformIcon}>
                 <Icon width={26} height={26} />
               </span>
               <h3 className={styles.platformName}>{name}</h3>
               <p className={styles.platformArtifacts}>{artifacts}</p>
               <p className={styles.platformNote}>{note}</p>
-              <span className={styles.platformCta}>
-                Download
-                <Arrow width={14} height={14} />
-              </span>
-            </a>
+              <div className={styles.platformCtas}>
+                {downloads.map(({ label, href }) => (
+                  <a
+                    key={href}
+                    href={href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className={styles.platformCta}
+                  >
+                    {label}
+                    <Arrow width={14} height={14} />
+                  </a>
+                ))}
+              </div>
+            </div>
           ))}
         </div>
 
@@ -113,17 +117,16 @@ ferrocrypt decrypt -i ./out/secret.fcr -o ./plain \\
                 <CopyButton text="cargo add ferrocrypt" />
               </div>
               <pre className={styles.codeBlock}>
-{`use ferrocrypt::{encrypt, decrypt};
+{`use ferrocrypt::{Decryptor, Encryptor, Passphrase};
 
 // Encrypt a file with a passphrase
-encrypt::passphrase(
-    "secret.txt",
-    "./out",
-    passphrase,
-)?;
+let out = Encryptor::with_passphrase(Passphrase::new("correct horse"))
+    .write("secret.txt", "./out", |_| {})?;
 
-// Decrypt with credentials chosen by the file
-decrypt::run("./out/secret.fcr", "./plain", &creds)?;`}
+// Decrypt: the file header says which credential it needs
+if let Decryptor::Passphrase(d) = Decryptor::open(&out.output_path)? {
+    d.decrypt(Passphrase::new("correct horse"), "./plain", |_| {})?;
+}`}
               </pre>
             </article>
           </div>

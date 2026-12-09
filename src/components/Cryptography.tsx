@@ -61,7 +61,7 @@ const commitments = [
   },
   {
     title: "Atomic, no-clobber output",
-    body: "Files stage to .incomplete first. Final renames refuse to overwrite. Failed decrypts leave no plaintext at the target path.",
+    body: "Output is written under a temporary name first. Final renames refuse to overwrite. Failed decrypts leave no plaintext at the target path.",
   },
   {
     title: "Typed library errors",

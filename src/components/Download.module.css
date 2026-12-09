@@ -94,11 +94,18 @@
   flex: 1;
 }
 
+.platformCtas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.25rem;
+  margin-top: 0.75rem;
+}
+
 .platformCta {
   display: inline-flex;
   align-items: center;
   gap: 0.4rem;
-  margin-top: 0.75rem;
+  text-decoration: none;
   font-family: var(--font-mono);
   font-size: 0.78rem;
   letter-spacing: 0.04em;
@@ -106,7 +113,7 @@
   transition: color 0.2s ease, transform 0.2s ease;
 }
 
-.platform:hover .platformCta {
+.platformCta:hover {
   color: var(--cyan-1);
   transform: translateX(2px);
 }
